@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langchain
+langchain-community
+beautifulsoup4
+langchain-groq
+chromadb
+sentence-transformers
+pymupdf
+pdfplumber
+python-multipart
