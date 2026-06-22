@@ -32,7 +32,7 @@ This project is a Retrieval-Augmented Generation (RAG) application that lets use
 ### 1. Clone or download the repository
 
 ```bash
-git clone <repo-url>
+git clone "https://github.com/ChiragChaudhary01/AI-Notes-Intelligence-System.git"
 cd "RAG Project"
 ```
 
